@@ -1,0 +1,10 @@
+---
+- repo: local
+  hooks:
+    - id: dockerlint
+      name: dockerlint
+      description: Lint Dockerfiles for best practices, security, and efficiency
+      entry: python dockerlint.py
+      language: system
+      files: (Dockerfile|Containerfile)$
+      pass_filenames: true
